@@ -30,23 +30,23 @@
 		</Build>
 		<Compiler>
 			<Add option="-Wall" />
+			<Add option="-std=c++14" />
 			<Add option="-fexceptions" />
 		</Compiler>
-		<Unit filename="DoctorsFunctions.cpp">
-			<Option compile="0" />
-			<Option link="0" />
-		</Unit>
+		<Unit filename="Appointments.cpp" />
+		<Unit filename="Appointments.h" />
+		<Unit filename="Console.cpp" />
+		<Unit filename="Console.h" />
+		<Unit filename="DoctorsFunctions.cpp" />
 		<Unit filename="DoctorsFunctions.h" />
-		<Unit filename="PatientsFunctions.cpp">
-			<Option compile="0" />
-			<Option link="0" />
-		</Unit>
+		<Unit filename="Password.cpp" />
+		<Unit filename="Password.h" />
+		<Unit filename="PatientsFunctions.cpp" />
 		<Unit filename="PatientsFunctions.h" />
+		<Unit filename="Storage.cpp" />
+		<Unit filename="Storage.h" />
 		<Unit filename="UserAuthentication.h" />
-		<Unit filename="UserAuthenticationSystem.cpp">
-			<Option compile="0" />
-			<Option link="0" />
-		</Unit>
+		<Unit filename="UserAuthenticationSystem.cpp" />
 		<Unit filename="main.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />

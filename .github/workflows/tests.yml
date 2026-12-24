@@ -1,0 +1,26 @@
+name: Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            generator: Unix Makefiles
+          - os: windows-latest
+            generator: MinGW Makefiles
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -G "${{ matrix.generator }}"
+      - run: cmake --build build
+      - run: ctest --test-dir build --output-on-failure

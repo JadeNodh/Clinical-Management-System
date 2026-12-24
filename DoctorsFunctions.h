@@ -2,16 +2,16 @@
 #define DOCTORS_FUNCTIONS_H
 
 #include <string>
-#include <fstream>
-#include <vector>
 
-using namespace std;
+void doctorsMenu();
 
-// Function prototypes for doctor functionalities
-void doctorsMenu(const string& loggedInUsername);
-void acceptAppointments(const string& doctorLoginUsername);
-void viewSchedule(const string& doctorloggedInUsername);
-void accessPatientRecords(const vector<string>& patientUsernames, const vector<string>& patientNames, vector<string>& patientReports);
-vector<string> updatePatientRecords(const string& doctorLoginUsername, vector<string>& patientNames, vector<string>& patientUsernames);
-void markAppointmentComplete(const string& doctorloggedInUsername);
-#endif  // DOCTORS_FUNCTIONS_H
+// Doctors only see and change appointments made with them
+void viewSchedule(const std::string& doctorUsername);
+void acceptAppointments(const std::string& doctorUsername);
+void viewCompletedAppointments(const std::string& doctorUsername);
+void viewPendingAppointments(const std::string& doctorUsername);
+void updatePatientRecords(const std::string& doctorUsername);
+void accessPatientRecords();
+void markAppointmentComplete(const std::string& doctorUsername);
+
+#endif // DOCTORS_FUNCTIONS_H
