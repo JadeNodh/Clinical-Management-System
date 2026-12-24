@@ -8,3 +8,7 @@ build/
 
 # Accounts and records created while using the program
 data/
+
+# Website
+node_modules/
+dist/

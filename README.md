@@ -4,6 +4,10 @@ A console program in C++ for a small clinic. Patients book appointments and read
 
 I built the first version as coursework for the Programming Fundamentals module at Lanka Nippon Biztech Institute.
 
+There is also a [website version](web/README.md) with the same rules, in the `web` folder.
+
+![The website's booking page](web/docs/book.png)
+
 ## What it does
 
 **Patients** can register, book an appointment with a doctor, cancel a pending one, see the status of each appointment, read their medical records and update their details.
