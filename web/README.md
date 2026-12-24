@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Choose "Try as a doctor" or "Try as a patient", or log in to a sample account such as `dr.sample` or `maya.example` with the password `demo-clinic`. Open the site in two tabs to be a doctor in one and a patient in the other.
+Choose "Try as a doctor" or "Try as a patient", or log in to a demo account such as `dr.anil` or `maya.j` with the password `demo-clinic`. Open the site in two tabs to be a doctor in one and a patient in the other.
 
 `npm run build` makes a single file, `dist/index.html`, that any web host can serve.
 
