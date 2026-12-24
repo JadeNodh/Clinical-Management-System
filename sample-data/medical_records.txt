@@ -1,0 +1,7 @@
+Username: patient.one
+Date: 2026-12-24
+Doctor Name: Dr. Sample One
+Diagnosis Report: Seasonal allergy (sample)
+Medications Report: None
+Recommendations Report: Come back in two weeks
+

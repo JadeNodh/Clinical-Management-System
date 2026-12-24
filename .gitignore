@@ -1,0 +1,10 @@
+# Build output
+bin/
+obj/
+build/
+*.gch
+*.depend
+*.layout
+
+# Accounts and records created while using the program
+data/

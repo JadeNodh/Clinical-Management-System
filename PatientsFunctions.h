@@ -1,19 +1,13 @@
 #ifndef PATIENTS_FUNCTIONS_H
 #define PATIENTS_FUNCTIONS_H
 
-#include <iostream>
-#include <fstream>
-#include <vector>
-#include "UserAuthentication.h"
-#include <cstdio>
+#include <string>
 
-using namespace std;
-
-void patientsMenu(const string&  patientLoginUsername);
-void viewMedicalRecords(const string&  patientLoginUsername);
-vector<vector<string>> scheduleAppointments(const string& patientLoginUsername);
-void cancelAppointments(const string& patientLoginUsername, vector<vector<string>>& patientAppointments);
-void updatePersonalInformation(const string&  patientLoginUsername);
-void displayAppointments(const string& patientLoginUsername, vector<vector<string>>& patientAppointments);
+void patientsMenu();
+void viewMedicalRecords(const std::string& patientUsername);
+void scheduleAppointments(const std::string& patientUsername);
+void cancelAppointments(const std::string& patientUsername);
+void updatePersonalInformation(const std::string& patientUsername);
+void displayAppointments(const std::string& patientUsername);
 
 #endif // PATIENTS_FUNCTIONS_H

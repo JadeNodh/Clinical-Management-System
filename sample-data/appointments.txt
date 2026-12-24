@@ -1,0 +1,27 @@
+Appointment No: 1
+Patient Username: patient.one
+Patient Name: Demo Patient One
+Doctor Username: dr.sample
+Doctor Name: Dr. Sample One
+Date: 2099-03-02
+Time: 09:30
+Status: Accepted
+
+Appointment No: 2
+Patient Username: patient.one
+Patient Name: Demo Patient One
+Doctor Username: dr.example
+Doctor Name: Dr. Example Two
+Date: 2099-03-05
+Time: 14:00
+Status: Pending
+
+Appointment No: 3
+Patient Username: patient.two
+Patient Name: Demo Patient Two
+Doctor Username: dr.sample
+Doctor Name: Dr. Sample One
+Date: 2099-03-02
+Time: 10:00
+Status: Pending
+

@@ -1,0 +1,16 @@
+Username: patient.one
+Password: 100000$9747ec01410723553a658d0c82fc9bc1$8e124a1413a43cd6a4243f0bdfeac8aa939a0f63c26fe2389753feed5b6bf607
+Full Name: Demo Patient One
+Age: 30
+Gender: Female
+Blood Group: O+
+Phone: 0110000011
+
+Username: patient.two
+Password: 100000$54b5799a82c7f125f9b7c26b3e612911$aa702bc941b3d125120ce7ea008e1e568518397e716d9affe5327cf8464fc2c4
+Full Name: Demo Patient Two
+Age: 52
+Gender: Male
+Blood Group: B-
+Phone: 0110000012
+

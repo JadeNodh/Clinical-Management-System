@@ -1,0 +1,14 @@
+Username: dr.sample
+Password: 100000$16f8ecb11a80aa914138507978bef43f$a09554ba9ab0fa457513668ec7cf061f6ef890263839efe2009974622209b34e
+Full Name: Dr. Sample One
+Age: 45
+Gender: Male
+Phone: 0110000001
+
+Username: dr.example
+Password: 100000$12069fac881e8e538011131ddaa782ce$360421194fd6aa310abb3abf3113da584df91cc57c16d9652d6e824f366983b0
+Full Name: Dr. Example Two
+Age: 38
+Gender: Female
+Phone: 0110000002
+
