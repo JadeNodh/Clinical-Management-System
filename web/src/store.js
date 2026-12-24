@@ -4,7 +4,7 @@ import { useSyncExternalStore } from 'react';
 import { dayOf, timeOf } from './dates.js';
 import { sampleClinic } from './sample.js';
 
-const DATA = 'clinic-web-data';
+const DATA = 'clinic-web-data-2';
 const SESSION = 'clinic-web-user';
 
 export const now = () => {

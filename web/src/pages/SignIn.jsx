@@ -58,7 +58,7 @@ export default function SignIn() {
         <div className="card">
           <section className="try" aria-label="Try the demo">
             <h2>Just looking?</h2>
-            <p>Open the sample clinic. Everyone in it is made up.</p>
+            <p>Open the demo clinic. Everyone in it is made up.</p>
             <div className="buttons">
               <button type="button" className="main" onClick={() => setUser(SAMPLE_DOCTOR)}>Try as a doctor</button>
               <button type="button" className="main" onClick={() => setUser(SAMPLE_PATIENT)}>Try as a patient</button>
